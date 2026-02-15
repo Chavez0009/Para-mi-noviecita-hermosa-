@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>De mí para ti</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #2e1a47, #4b2e83, #6a4fb3);
+    color:#f2eaff;
+    display:flex;
+    justify-content:center;
+    overflow-x:hidden;
+}
+
+.corazon{
+    position:fixed;
+    bottom:-10px;
+    font-size:16px;
+    animation: subir 7s linear infinite;
+    opacity:0.5;
+}
+
+@keyframes subir{
+    0%{transform: translateY(0);}
+    100%{transform: translateY(-110vh);}
+}
+
+.contenedor{
+    max-width:800px;
+    padding:60px 25px;
+    line-height:1.8;
+}
+
+h1{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:5px;
+}
+
+.sub{
+    text-align:center;
+    font-size:13px;
+    opacity:0.8;
+    margin-bottom:40px;
+}
+
+p{
+    margin-bottom:18px;
+}
+
+.final{
+    margin-top:40px;
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>De mí para ti</h1>
+<div class="sub">para mi noviecita</div>
+
+<p>
+Judith,
+</p>
+
+<p>
+Desde que me preguntaste lo del momento exacto en el que me enamoré, me puse a pensar en todo desde el inicio. Y la verdad es que todo empezó mucho antes de lo que yo mismo quería aceptar.
+</p>
+
+<p>
+La primera vez que te vi pensé algo muy claro: que eras la niña más hermosa que jamás había visto. Y en mi cabeza dije “ella va a ser mi novia”.
+</p>
+
+<p>
+Ni siquiera te conocía bien, pero fue lo primero que se me vino a la mente.
+</p>
+
+<p>
+El día que fui a pedirte tu insta estaba demasiado nervioso. Iba casi corriendo pero al mismo tiempo dudando. Tenía miedo de que me dijeras que no. Por eso me trabé. No era porque no supiera qué decir, era porque sí me importaba.
+</p>
+
+<p>
+Cuando nos despedimos y cada quien se fue por su lado, yo solo pensaba en que ojalá sí me respondieras el mensaje en la noche.
+</p>
+
+<p>
+Y cuando lo hiciste, sentí esa emoción que no se siente con cualquiera.
+</p>
+
+<p>
+Luego vino el viernes cuando nos vimos de lejos y te saludé. Puede sonar tonto, pero desde ahí ya me gustaba verte sonreír.
+</p>
+
+<p>
+Pero el día que cambió todo fue el del pasto.
+</p>
+
+<p>
+Cuando me animé a decirte que nos viéramos, la verdad no lo pensé tanto, solo quería pasar tiempo contigo.
+</p>
+
+<p>
+Empezamos a hacernos preguntas y cuando te pregunté tu color favorito dijiste que verde, como el verde del árbol donde estábamos.
+</p>
+
+<p>
+Y yo te dije que pensé que dirías que como el verde de mis ojos.
+</p>
+
+<p>
+Te reíste.
+</p>
+
+<p>
+Y ahí fue cuando algo hizo clic.
+</p>
+
+<p>
+No fue solo que te rieras. Fue cómo te reíste. Fue lo natural que se sintió. Fue lo fácil que era estar contigo.
+</p>
+
+<p>
+Ese mismo día me enamoré.
+</p>
+
+<p>
+No fue días después. No fue con el tiempo.
+</p>
+
+<p>
+Fue esa tarde, acostados en el pasto, cuando escuché tu risa y pensé que era la más bonita que había escuchado.
+</p>
+
+<p>
+Después de ese día empecé a darme cuenta de cosas.
+</p>
+
+<p>
+Que cuando estaba contigo se me olvidaba todo lo demás.
+Que podía hablar de cualquier cosa sin sentirme raro.
+Que el tiempo se pasaba demasiado rápido.
+</p>
+
+<p>
+Y cuando empecé a pensar en eso más seguido, entendí que no solo me gustabas.
+</p>
+
+<p>
+Ya estaba enamorado.
+</p>
+
+<p>
+Amor, yo sé que no soy la mejor persona del mundo, pero contigo he intentado ser la mejor versión de mí.
+</p>
+
+<p>
+Gracias por ser mi novia. Gracias por ser esa niña tan maravillosa. Y gracias por amarme.
+</p>
+
+<div class="final">
+Te amo mucho mucho así de que demasiado.
+</div>
+
+</div>
+
+<script>
+setInterval(function(){
+    var corazon = document.createElement("div");
+    corazon.className="corazon";
+    corazon.innerHTML="♡";
+    corazon.style.left=Math.random()*100+"vw";
+    corazon.style.animationDuration=(Math.random()*3+5)+"s";
+    document.body.appendChild(corazon);
+    setTimeout(()=>{corazon.remove();},7000);
+},900);
+</script>
+
+</body>
+</html>
